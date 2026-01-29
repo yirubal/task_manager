@@ -7,7 +7,7 @@ use App\Http\Controllers\TaskController;
 
 
 
-Route::get('/', [TaskController::class, 'index'])->name('home');
+Route::redirect('/', '/tasks');
 
 Route::get('/tasks', [TaskController::class, 'index'])->name('tasks.index');
 Route::post('/tasks', [TaskController::class, 'store']);
